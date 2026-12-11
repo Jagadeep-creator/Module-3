@@ -10,8 +10,21 @@ To write a Python program that calculates the **sum of all elements** in a list.
 
 ## 🧾 Program
 
-Add code here
+```python
+numbers = [10, 20, 30, 40, 50]
+total = sum(numbers)
+print("Sum of list items:", total)
+```
 
 ## Output
 
+```text
+PS C:\Python-Lab-Record\Module-3> python Question-1.py
+Sum of list items: 150
+```
+
+![Output Screenshot](screenshots/Question-1.png)
+
 ## Result
+
+Thus, the Python program has been written and executed successfully.
